@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eaf4ff">
+  <meta name="robots" content="noindex, nofollow">
+  <title>دفتر بسبوسة</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="gate">
+    <form id="gateForm" class="paper" novalidate>
+      <span class="tape" aria-hidden="true"></span>
+      <h1>الدفتر ده<br>لبسبوسة بس</h1>
+      <label for="pass">اكتبي كلمة السر</label>
+      <input id="pass" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button type="submit" class="btn">افتحي الدفتر</button>
+      <p id="gateError" role="alert"></p>
+    </form>
+  </section>
+
+  <main id="site" hidden>
+    <header class="hero">
+      <p class="hello">يا</p>
+      <h2>بسبوسة</h2>
+      <svg class="scribble draw" viewBox="0 0 320 40" aria-hidden="true">
+        <path class="o" pathLength="1" d="M8 24C70 6 130 34 190 18s90-8 122 2"/>
+        <path class="b" pathLength="1" d="M20 32C90 18 150 40 210 28s70-10 96-4"/>
+      </svg>
+      <div id="stickers" aria-hidden="true"></div>
+      <p id="heroText"></p>
+      <a class="btn" href="#days">اقلبي الصفحة</a>
+    </header>
+
+    <section id="days" class="block">
+      <h3>أيامنا</h3>
+      <ol id="moments"></ol>
+    </section>
+
+    <section class="block">
+      <h3>الصور</h3>
+      <div id="gallery"></div>
+    </section>
+
+    <section class="block">
+      <h3>الفيديوهات</h3>
+      <div id="videos"></div>
+    </section>
+
+    <section class="block">
+      <h3>مزيكتنا</h3>
+      <ul id="tracks"></ul>
+    </section>
+
+    <section class="block">
+      <h3>افتحي لما...</h3>
+      <div id="letters"></div>
+    </section>
+
+    <section class="block center">
+      <h3>لما تتعبي</h3>
+      <p class="lead">دوسي على القلب وفضلي دايسة، وخدي نفس بالراحة.</p>
+      <button id="hold" type="button">
+        <svg viewBox="0 0 200 180" aria-hidden="true">
+          <defs><clipPath id="hc"><path d="M100 168C40 130 10 98 10 60C10 30 32 12 58 12c20 0 34 12 42 28c8-16 22-28 42-28c26 0 48 18 48 48c0 38-30 70-90 108z"/></clipPath></defs>
+          <g clip-path="url(#hc)"><rect class="base" width="200" height="180"/><rect class="fill" width="200" height="180"/></g>
+          <path class="edge" d="M100 168C40 130 10 98 10 60C10 30 32 12 58 12c20 0 34 12 42 28c8-16 22-28 42-28c26 0 48 18 48 48c0 38-30 70-90 108z"/>
+        </svg>
+        <span class="label">دوسي هنا</span>
+      </button>
+      <p id="holdMsg" role="status"></p>
+    </section>
+
+    <section class="block center">
+      <h3>صينية الـ<span id="total">200</span> نية</h3>
+      <p class="lead">كل حتة بسبوسة نية في رقبتي. دوسي على أي حتة.</p>
+      <div id="tray"></div>
+      <p id="niyya" class="note" role="status"></p>
+    </section>
+
+    <section class="block center">
+      <h3>ارسمي وأنا أكمّلك</h3>
+      <p class="lead">إنتي بالأزرق، وأنا بكمّل النص التاني بالبرتقالي.</p>
+      <canvas id="pad" aria-label="لوحة رسم"></canvas>
+      <div class="row">
+        <button id="clearPad" type="button" class="btn ghost">امسحي</button>
+        <button id="savePad" type="button" class="btn">احفظي الرسمة</button>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3>الحكاية من أولها</h3>
+      <article id="story" class="paper"></article>
+    </section>
+  </main>
+
+  <dialog id="viewer">
+    <form method="dialog"><button class="btn ghost">اقفلي</button></form>
+    <div id="viewerBody"></div>
+  </dialog>
+
+  <audio id="bg" loop preload="auto"></audio>
+  <button id="bgToggle" type="button" hidden aria-pressed="false">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="txt">شغّلي المزيكا</span>
+  </button>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
